@@ -1,0 +1,147 @@
+.shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #101827;
+  color: #e5e7eb;
+  padding: 24px;
+}
+
+.brand {
+  color: #ffffff;
+  font-weight: 800;
+  margin-bottom: 32px;
+}
+
+.sidebar nav {
+  display: grid;
+  gap: 8px;
+}
+
+.sidebar a {
+  border-radius: 8px;
+  padding: 10px 12px;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background: #1f2937;
+}
+
+.content {
+  padding: 32px;
+}
+
+.topbar,
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.eyebrow {
+  color: #64748b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  margin: 0 0 6px;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  margin: 0;
+}
+
+button {
+  background: #111827;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  cursor: pointer;
+  min-height: 40px;
+  padding: 0 14px;
+}
+
+.metrics {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 28px 0;
+}
+
+.metric {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.metric p,
+.metric span {
+  color: #64748b;
+  margin: 0;
+}
+
+.metric strong {
+  display: block;
+  font-size: 1.8rem;
+  margin: 10px 0;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.table {
+  display: grid;
+  margin-top: 20px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1fr 1fr;
+  min-height: 54px;
+  padding: 0 12px;
+  align-items: center;
+  border-top: 1px solid #e5e7eb;
+}
+
+.head {
+  color: #64748b;
+  font-size: 0.85rem;
+  font-weight: 700;
+  min-height: 40px;
+}
+
+.row strong {
+  background: #fee2e2;
+  border-radius: 999px;
+  color: #991b1b;
+  display: inline-flex;
+  font-size: 0.72rem;
+  margin-left: 8px;
+  padding: 3px 8px;
+}
+
+@media (max-width: 900px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
